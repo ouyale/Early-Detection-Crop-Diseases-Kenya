@@ -25,7 +25,7 @@
 <br>
 
 <p align="center">
-  <img src="images/banner.png" width="600" alt="Crop Disease Detection in Kenya"/>
+  <img src="images/banner.jpg" width="600" alt="Crop Disease Detection in Kenya"/>
 </p>
 
 <br>
