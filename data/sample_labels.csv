@@ -1,0 +1,101 @@
+image_id,label,disease_name,image_path,image_exists
+157078263.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_157078263.jpg,True
+1574893536.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1574893536.jpg,True
+1575013487.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1575013487.jpg,True
+1576606254.jpg,0,Cassava Bacterial Blight (CBB),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Bacterial_Blight_(CBB)_1576606254.jpg,True
+1579761476.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1579761476.jpg,True
+1581274070.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1581274070.jpg,True
+1583452886.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1583452886.jpg,True
+1586131534.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1586131534.jpg,True
+159163820.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_159163820.jpg,True
+1593185834.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1593185834.jpg,True
+1593622565.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1593622565.jpg,True
+159364760.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_159364760.jpg,True
+1593671887.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1593671887.jpg,True
+1593718763.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1593718763.jpg,True
+1594306558.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1594306558.jpg,True
+1594317361.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1594317361.jpg,True
+1594527839.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1594527839.jpg,True
+1595079320.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1595079320.jpg,True
+1595085512.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1595085512.jpg,True
+1595096662.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1595096662.jpg,True
+1595141360.jpg,0,Cassava Bacterial Blight (CBB),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Bacterial_Blight_(CBB)_1595141360.jpg,True
+1595485153.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1595485153.jpg,True
+1595574343.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1595574343.jpg,True
+1595577438.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1595577438.jpg,True
+1595866872.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1595866872.jpg,True
+1595991978.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1595991978.jpg,True
+1596196838.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1596196838.jpg,True
+1596278382.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1596278382.jpg,True
+1596461528.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1596461528.jpg,True
+1596468225.jpg,0,Cassava Bacterial Blight (CBB),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Bacterial_Blight_(CBB)_1596468225.jpg,True
+159654644.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_159654644.jpg,True
+1597235607.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1597235607.jpg,True
+1597577379.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1597577379.jpg,True
+1597845268.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1597845268.jpg,True
+1598014441.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598014441.jpg,True
+1598087640.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598087640.jpg,True
+1598187662.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598187662.jpg,True
+1598194958.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598194958.jpg,True
+15982075.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_15982075.jpg,True
+1598320375.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598320375.jpg,True
+1598396225.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1598396225.jpg,True
+1598690693.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1598690693.jpg,True
+1599378224.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1599378224.jpg,True
+1599665158.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1599665158.jpg,True
+1600011797.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1600011797.jpg,True
+1600111988.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1600111988.jpg,True
+1600157246.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1600157246.jpg,True
+1600742587.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1600742587.jpg,True
+1600762531.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1600762531.jpg,True
+1600900862.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1600900862.jpg,True
+1601382474.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1601382474.jpg,True
+1601545456.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1601545456.jpg,True
+1601560938.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1601560938.jpg,True
+1601764877.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1601764877.jpg,True
+1602157367.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1602157367.jpg,True
+1602254033.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1602254033.jpg,True
+1602370906.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1602370906.jpg,True
+1602453903.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1602453903.jpg,True
+1602542703.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1602542703.jpg,True
+1602599549.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1602599549.jpg,True
+1603012255.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1603012255.jpg,True
+1603130456.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1603130456.jpg,True
+1603131722.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1603131722.jpg,True
+1603286748.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1603286748.jpg,True
+16033842.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_16033842.jpg,True
+1603729463.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1603729463.jpg,True
+1604328731.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1604328731.jpg,True
+1604513601.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1604513601.jpg,True
+1605560939.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1605560939.jpg,True
+1606256494.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1606256494.jpg,True
+1606458459.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1606458459.jpg,True
+1606494561.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1606494561.jpg,True
+1606670390.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1606670390.jpg,True
+1606690131.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1606690131.jpg,True
+1606801147.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1606801147.jpg,True
+1607087968.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1607087968.jpg,True
+160835156.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_160835156.jpg,True
+160845950.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_160845950.jpg,True
+1608599582.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1608599582.jpg,True
+1608836835.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1608836835.jpg,True
+1608857677.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1608857677.jpg,True
+1608948365.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1608948365.jpg,True
+1609127882.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1609127882.jpg,True
+1609948219.jpg,0,Cassava Bacterial Blight (CBB),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Bacterial_Blight_(CBB)_1609948219.jpg,True
+1610155369.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610155369.jpg,True
+1610261213.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610261213.jpg,True
+1610293163.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610293163.jpg,True
+1610505683.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610505683.jpg,True
+1610520050.jpg,1,Cassava Brown Streak Disease (CBSD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Brown_Streak_Disease_(CBSD)_1610520050.jpg,True
+1610546537.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610546537.jpg,True
+1610632486.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1610632486.jpg,True
+1611142189.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1611142189.jpg,True
+1611662564.jpg,4,Healthy,D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Healthy_1611662564.jpg,True
+1611894117.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1611894117.jpg,True
+1611948994.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1611948994.jpg,True
+1612059624.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1612059624.jpg,True
+161212223.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_161212223.jpg,True
+1612152421.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1612152421.jpg,True
+1612177465.jpg,2,Cassava Green Mottle (CGM),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Green_Mottle_(CGM)_1612177465.jpg,True
+1612215855.jpg,3,Cassava Mosaic Disease (CMD),D:\_Crop+diseases+classification+dataset_Data-20230322T202853Z-002\Data\train_images\Cassava_Mosaic_Disease_(CMD)_1612215855.jpg,True
